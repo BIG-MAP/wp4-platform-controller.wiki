@@ -6,6 +6,7 @@
 | Vacuum + Rotary Evaporator |  |  | https://github.com/melih-tas/BIG-MAP_ROTI | Shahbaz's student developed an API (link?) |
 | Draining System (LLE) | Separates two liquid phases into two separate containers | Deployed | https://github.com/BIG-MAP/wp4-LLE/tree/master/Detection/Software/API/FastAPI/BeltDrainLLE |  |
 | Cleaning Pump |  |  | https://github.com/BIG-MAP/wp4-LLE/blob/master/Detection/Software/software/API/FastAPI/DiaphragmPumpLLE/DiaphragmPumpLLE.py |  |
+| Peristaltic Pump |  |  |  |  |
 
 Statuses:
 
