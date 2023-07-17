@@ -5,7 +5,7 @@
 | Robotic Arm (CU) |  | ? | Profinet, OPC-UA  |  |  |
 | Vacuum + Rotary Evaporator |  |  |  | https://github.com/melih-tas/BIG-MAP_ROTI | |
 | Draining System (LLE) | Separates two liquid phases into two separate containers | Deployed | Serial, HTTP | https://github.com/BIG-MAP/wp4-LLE/tree/master/Detection/Software/API/FastAPI/BeltDrainLLE |  |
-| Cleaning Pump |  | Driver + HTTP API developed | Serial, HTTP | https://github.com/BIG-MAP/wp4-LLE/blob/master/Detection/Software/software/API/FastAPI/DiaphragmPumpLLE/DiaphragmPumpLLE.py |  |
+| Cleaning Pump |  | Driver + Server developed | Serial, HTTP | https://github.com/BIG-MAP/wp4-LLE/blob/master/Detection/Software/software/API/FastAPI/DiaphragmPumpLLE/DiaphragmPumpLLE.py |  |
 | Peristaltic Pump |  | ? |  |  | [pumpDocumentation.docx](https://github.com/BIG-MAP/wp4-platform-controller/files/12013555/pumpDocumentation.docx) |
 
 
