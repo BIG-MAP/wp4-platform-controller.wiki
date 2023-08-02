@@ -1,6 +1,6 @@
 | Subsystem | Purpose | Status | Communication | Source code | Notes |
 | --------- | ------- | ------ | ------------- | ----------- | ----- |
-| Dosing Unit |  | Driver developed | Serial, HTTP | https://github.com/BIG-MAP/Dosimat-876-Plus-API, https://github.com/Jonasivers/DosingUnit/blob/master/DosingUnit_API.py | https://www.metrohm.com/da_dk/products/8/8768/88768003.html, SDK https://www.metrohm.com/da_dk/service/software-center/autolab-sdk.html |
+| Dosing Unit |  | Driver + Server + Tested | Serial, HTTP | https://github.com/BIG-MAP/wp4-dosing-unit | https://www.metrohm.com/da_dk/products/8/8768/88768003.html, SDK https://www.metrohm.com/da_dk/service/software-center/autolab-sdk.html, https://github.com/BIG-MAP/Dosimat-876-Plus-API, https://github.com/Jonasivers/DosingUnit/blob/master/DosingUnit_API.py |
 | Heater + Magnetic Stirrer + Scales |  | Driver developed partially | Serial, HTTP | https://github.com/BIG-MAP/wp4-LLE/blob/master/Detection/Software/Drivers/WeightMixer/WeightMixerDriver.py | https://www.ika.com/en/Products-LabEq/Magnetic-Stirrers-pg188/RET-control-visc-white-5030000/ (Heater part missing?) |
 | Robotic Arm (CU) |  | ? | Profinet, OPC-UA  |  |  |
 | Vacuum + Rotary Evaporator |  | Server developed |  | https://github.com/buchi-labortechnik-ag/openinterface_rotavapor | https://github.com/melih-tas/BIG-MAP_ROTI |
